@@ -54,6 +54,8 @@ Saved layouts are under **Layouts** in the menu, and each has a link, `fractal:/
 
 A window alone in view fills the screen, without the gap around it.
 
+With more than one display, each display (and each of its desktops) has a layout of its own. ⌃⌥ arrows past the edge of a display move the window to the display on that side, beside the nearest tile there; ⌃⌥⇧ arrows move the focus across the same way. Drag a window onto a tile on another display to swap or split there, or onto an empty display to fill it. Unplug a display and its windows move to the others; plug it back in and they return to their places.
+
 After each zoom, a small map of the whole layout shows for a moment with the view outlined.
 
 Change shortcuts under **Shortcuts and Links…** in the menu. Each command also has a `fractal://` link (for example `fractal://zoom-in`) for Raycast, Alfred, Shortcuts or scripts. **Settings…** has the gap between tiles, animations, the map, open at login and apps to leave alone.

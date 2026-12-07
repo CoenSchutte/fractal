@@ -2,9 +2,9 @@
 
 A tiling window manager for macOS. Your windows sit in tiles that never overlap, split as deep as you like, and you can zoom into any part of the layout.
 
-![New windows split the focused tile; a window too small for its tile shows as a picture; the view zooms in and back out](docs/demo.svg)
+![New windows split the focused tile; a window too small for its tile shows as a picture; the view zooms in and back out](https://fractalwm.app/demo.svg)
 
-Website: [coenschutte.github.io/fractal](https://coenschutte.github.io/fractal/)
+Website: [fractalwm.app](https://fractalwm.app/)
 
 Needs a Mac with Apple silicon and macOS 14 or later.
 

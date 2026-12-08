@@ -15,7 +15,7 @@ Needs a Mac with Apple silicon and macOS 14 or later.
 3. Paste your license key when Fractal asks for it.
 4. The welcome window asks for **Accessibility** (required, to move windows) and **Screen Recording** (optional, for pictures of windows in small tiles), and points out other window tools that would get in the way. Click **Start with the Tour** to see everything in about two minutes.
 
-Fractal updates itself: it checks once a day, or use **Check for Updates…** in its menu.
+Fractal updates itself: it checks every hour, or use **Check for Updates…** in its menu.
 
 If you use Rectangle or a similar tool, quit it: it uses the same shortcuts and moves windows too.
 

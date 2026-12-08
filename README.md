@@ -30,6 +30,7 @@ New windows split the focused tile in half. Closing a window gives its space bac
 | ⌃⌥ ⌫ | Show everything |
 | ⌃⌥ arrows | Move the focused window into the next tile |
 | ⌃⌥⇧ arrows | Move the focus to the next window |
+| ⌃⌘ arrows | Dock the focused window into the next tile, splitting it the other way: windows side by side stack, stacked ones go side by side, on the side of the arrow |
 | ⌃⌥⇧ = / ⌃⌥⇧ − | Grow / shrink the focused window's tile |
 | ⌃⌥ F | Fit: the focused window's tile takes the smallest size its app allows, so a picture tile becomes the window |
 | ⌃⌥ Space | Find a window by its title or app and go to it; saved layouts and commands are found there too |
